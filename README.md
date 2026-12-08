@@ -19,6 +19,16 @@ In this exercise, you will:
 3. Open a pull request
 4. Merge your pull request
 
+### Try the learning and life dashboard
+
+This repository also includes Orbit, a small dashboard for organizing study and everyday plans. It runs locally with Python 3 and stores your plans in `dashboard/data.json`.
+
+```bash
+python3 dashboard/server.py
+```
+
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. To run its API tests, use `python3 -m unittest discover -s dashboard/tests`.
+
 ### How to start this exercise
 
 Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.

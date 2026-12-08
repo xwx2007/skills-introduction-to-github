@@ -25,6 +25,9 @@
 *.log
 *.sql
 *.sqlite
+dashboard/data.json
+__pycache__/
+*.py[cod]
 
 # OS generated files #
 ######################
